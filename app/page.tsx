@@ -75,6 +75,7 @@ export default function Home() {
             </h1>
             <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center">
               <a
+                data-magnetic
                 href={`mailto:${EMAIL}?subject=Site%20visit%20request`}
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-ctg-orange px-6 py-3.5 text-sm font-semibold text-ink shadow-[0_8px_24px_-8px_rgba(255,160,14,0.6)] transition-colors hover:bg-ctg-orange-dark"
               >
@@ -83,6 +84,7 @@ export default function Home() {
               </a>
               <a
                 href={`tel:${PHONE_TEL}`}
+                data-magnetic
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
                 <Phone className="h-4 w-4" aria-hidden />
@@ -153,7 +155,7 @@ export default function Home() {
             <div className="mt-12 grid gap-6 md:grid-cols-2">
               {markets.map((m) => (
                 <article key={m.id} className="group flex flex-col overflow-hidden rounded-3xl border border-stone-200 bg-white">
-                  <div className="relative aspect-[16/10] overflow-hidden">
+                  <div data-wipe className="relative aspect-[16/10] overflow-hidden bg-stone-200">
                     <Image
                       src={m.image}
                       alt={m.imageAlt}
@@ -221,7 +223,7 @@ export default function Home() {
 
             <div className="pb-24 sm:pb-10">
               <div className="relative">
-                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
+                <div data-wipe className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-stone-200">
                   <Image
                     src="/images/estimating1.jpg"
                     alt="Engineer reviewing a project on a tablet"

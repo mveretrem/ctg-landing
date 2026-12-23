@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Archivo, Inter } from "next/font/google"
 import { ADDRESS_LINES, BRAND, EMAIL, PHONE_TEL, SERVICE_AREA, SITE_URL, companiesData } from "./data"
 import "./globals.css"
+import { SiteMotion } from "./components/SiteMotion"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo" })
@@ -72,6 +73,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
+        <SiteMotion />
       </body>
     </html>
   )
